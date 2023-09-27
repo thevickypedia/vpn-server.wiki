@@ -109,4 +109,7 @@ vpn_server.test_vpn()
 ```
 
 Running a test will confirm three things
-- GET connection to public IP address, public DNS name and the alias record (if `hosted_zone` and `subdomain` are provided)
+1. GET connection to public IP address, public DNS name and the alias record (if `hosted_zone` and `subdomain` are provided)
+2. SSH connectivity on port 22 to the public DNS
+3. Service availability on VPN server
+
