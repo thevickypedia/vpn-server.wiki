@@ -1,10 +1,12 @@
-
 # VPN Server
+
+### Why `vpn-server`?
 - You need a VPN but don't want to pay for it?
 - [OpenVPN](https://openvpn.net/) is the solution, but configuring it manually can be a lengthy process.
 - Once configured, keeping the instance up all the time costs **$$**.
 - Scaling up/down a VPN server on demand can make that lengthy process an absolute nightmare.
-- This module allows you to create your own on demand VPN server in under 2 minutes.
+- This module allows you to create your own on demand VPN server with a single call. ETA: ~2 minutes.
+- Done using your own VPN server? Simply delete all the AWS resources with a single call. ETA: ~10 seconds.
 - The solution is fully automated and runs with `OpenVPN` using `AWS EC2`.
 
 ### How it works
@@ -112,6 +114,11 @@ Running a test will confirm three things
 1. GET connection to public IP address, public DNS name and the alias record (if `hosted_zone` and `subdomain` are provided)
 2. SSH connectivity on port 22 to the public DNS
 3. Service availability on VPN server
+
+### Unknowns
+- `vpn-server` uses built-in waiter to await instance warmup and SSH connectivity
+- These waiters _may_ potentially trigger a `WaiterError` (not caught during testing)
+- There are exception handlers in place to handle them, so retry if connectivity is lost 
 
 [AMI_ALIAS]: https://aws.amazon.com/marketplace/server/configuration?productId=fe8020db-5343-4c43-9e65-5ed4a825c931#:~:text=Ami%20Alias
 [PRODUCT_PAGE]: https://aws.amazon.com/marketplace/server/procurement?productId=fe8020db-5343-4c43-9e65-5ed4a825c931
