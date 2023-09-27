@@ -113,3 +113,5 @@ Running a test will confirm three things
 2. SSH connectivity on port 22 to the public DNS
 3. Service availability on VPN server
 
+[AMI_ALIAS]: https://aws.amazon.com/marketplace/server/configuration?productId=fe8020db-5343-4c43-9e65-5ed4a825c931#:~:text=Ami%20Alias
+[PRODUCT_PAGE]: https://aws.amazon.com/marketplace/server/procurement?productId=fe8020db-5343-4c43-9e65-5ed4a825c931
