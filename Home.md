@@ -96,7 +96,7 @@ In the example provided above,
 - `open.vpn.myzone.com` will be server hostname
 - an `instance_type` of at least `t2.micro` is required
 - any string values can be used for the args `key_pair`, `security_group`, and `vpn_info`
-    - :bulb: use a suffix str(int(time.time())) to avoid redundancies when spinning up multiple vpn servers
+    - :bulb: use a suffix `str(int(time.time()))` to avoid overwrites when spinning up multiple VPN servers
 - `key_pair` and `vpn_info` will be used as filenames, so use appropriate naming convention
 
 ### Test
