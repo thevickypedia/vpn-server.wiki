@@ -1,3 +1,5 @@
+## VPN Server
+
 ### Why `vpn-server`?
 - You need a VPN but don't want to pay for it?
 - [OpenVPN](https://openvpn.net/) is the solution, but configuring it manually can be a lengthy process.
