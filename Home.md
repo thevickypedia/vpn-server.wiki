@@ -21,9 +21,7 @@
 - This module can also be used to clean up all the AWS resources spun up for creating a vpn server.
 
 ### ENV Variables
-Environment variables are loaded from any `env` file if present.
-
-More on Environment variables
+Environment variables can be loaded from any `env` file.
 
 **Mandatory**
 - **VPN_USERNAME** - Username to access `OpenVPN Connect` client.
