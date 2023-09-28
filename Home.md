@@ -1,4 +1,8 @@
-## VPN Server
+# VPN Server
+
+## Description
+`vpn-server` is a light weight package, that provides a fully automated, and highly scalable solution to create your own on-demand VPN server.
+This package is portable, and platform independent offering the ability to scale up and scale down instances on the go.
 
 ### Why `vpn-server`?
 - You need a VPN but don't want to pay for it?
