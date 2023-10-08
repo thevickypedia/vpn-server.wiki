@@ -50,14 +50,14 @@ By default, `vpn-server` loads all the environment variables from a `.env` file 
 
 ### Use case 1
 
-To use a custom `.env` file, specify it before instantiating the object.
+To use a custom `.env` file, set the filename to the env var `env_file` before importing `vpn` module.
 
 ```python
 import os
 
-import vpn
-
 os.environ['env_file'] = 'custom.env'
+
+import vpn
 
 vpn_server = vpn.VPNServer()
 vpn_server.create_vpn_server()
