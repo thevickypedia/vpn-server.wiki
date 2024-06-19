@@ -118,7 +118,7 @@ Running a test will confirm three things
 
 ### Unknowns
 - `vpn-server` uses built-in waiter to await instance warmup and SSH connectivity
-- These waiters _may_ potentially trigger a `WaiterError` (not caught during testing)
+- These waiters _may_ potentially trigger a `WaiterError` (never ran into this during testing)
 - There are exception handlers in place to handle them, so retry if connectivity is lost 
 
 [AMI_ALIAS]: https://aws.amazon.com/marketplace/server/configuration?productId=fe8020db-5343-4c43-9e65-5ed4a825c931#:~:text=Ami%20Alias
