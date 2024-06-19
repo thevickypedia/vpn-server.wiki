@@ -13,9 +13,9 @@ This package is portable, and platform independent offering the ability to scale
 - The solution is fully automated and runs with `OpenVPN` using `AWS EC2`.
 
 ## How it works
-- Create an AWS EC2 instance using a pre-built OpenVPN AMI.
-- Create a security group with the necessary ports allowed.
-- Configure the vpn server using SSH.
+- Creates an AWS EC2 instance using a pre-built OpenVPN AMI.
+- Creates a security group with the necessary ports allowed.
+- Configures the VPN server using SSH.
 - Download the [OpenVPN client](https://openvpn.net/vpn-client/) and connect using the public DNS of the ec2 instance.
 - All set! Now the internet traffic will be routed through the VPN. Verify it using an [IP Lookup](https://whatismyipaddress.com/)
 > To take it a step further, if you have a registered domain in AWS,
